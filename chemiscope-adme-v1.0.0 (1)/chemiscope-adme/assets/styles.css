@@ -1,0 +1,6 @@
+.block-container {padding-top: 1.8rem; padding-bottom: 3rem; max-width: 1400px;}
+.hero {padding: 1.5rem 1.7rem; border-radius: 18px; background: linear-gradient(120deg,#ecfdf5,#eff6ff); border: 1px solid #dbeafe; margin-bottom: 1.2rem;}
+.hero h1 {margin-bottom: .25rem;}
+.soft-card {padding: 1rem 1.1rem; border: 1px solid #e2e8f0; border-radius: 14px; background: white; height: 100%;}
+.small-muted {color:#64748b; font-size:.9rem;}
+[data-testid="stMetric"] {background:white; border:1px solid #e2e8f0; padding:.7rem; border-radius:12px;}

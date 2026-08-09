@@ -1,0 +1,10 @@
+{
+  "esol": {"name": "ESOL", "authors": "John S. Delaney", "year": 2004, "doi": "10.1021/ci034243x"},
+  "tpsa": {"name": "Fragment-based TPSA", "authors": "Ertl, Rohde and Selzer", "year": 2000, "doi": "10.1021/jm000942e"},
+  "veber": {"name": "Veber oral bioavailability criteria", "authors": "Veber et al.", "year": 2002, "doi": "10.1021/jm020017n"},
+  "ghose": {"name": "Ghose drug-like filter", "authors": "Ghose, Viswanadhan and Wendoloski", "year": 1999, "doi": "10.1021/cc9800071"},
+  "muegge": {"name": "Muegge drug-like criteria", "authors": "Muegge, Brittelli and Heald", "year": 2001, "doi": "10.1021/jm015507e"},
+  "boiled_egg": {"name": "BOILED-Egg", "authors": "Daina and Zoete", "year": 2016, "doi": "10.1002/cmdc.201600182"},
+  "skin": {"name": "Potts-Guy skin permeability relationship", "authors": "Potts and Guy", "year": 1992, "doi": "10.1023/A:1015810312465"},
+  "sa": {"name": "Synthetic accessibility score", "authors": "Ertl and Schuffenhauer", "year": 2009, "doi": "10.1186/1758-2946-1-8"}
+}

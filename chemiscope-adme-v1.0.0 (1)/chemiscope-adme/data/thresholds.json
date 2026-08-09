@@ -1,0 +1,7 @@
+{
+  "lipinski": {"mw_max": 500, "logp_max": 5, "hbd_max": 5, "hba_max": 10},
+  "ghose": {"mw_min": 160, "mw_max": 480, "logp_min": -0.4, "logp_max": 5.6, "atoms_min": 20, "atoms_max": 70, "mr_min": 40, "mr_max": 130},
+  "veber": {"rotatable_bonds_max": 10, "tpsa_max": 140},
+  "egan": {"logp_max": 5.88, "tpsa_max": 131.6},
+  "muegge": {"mw_min": 200, "mw_max": 600, "logp_min": -2, "logp_max": 5, "tpsa_max": 150, "rings_max": 7, "carbon_min": 5, "hetero_min": 2, "rotatable_bonds_max": 15, "hba_max": 10, "hbd_max": 5}
+}

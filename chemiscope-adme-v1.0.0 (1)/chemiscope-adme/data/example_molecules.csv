@@ -1,0 +1,8 @@
+Compound,SMILES
+Aspirin,CC(=O)OC1=CC=CC=C1C(=O)O
+Ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O
+Caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C
+Paracetamol,CC(=O)NC1=CC=C(C=C1)O
+Ethanol,CCO
+Diclofenac,O=C(O)Cc1ccccc1Nc1c(Cl)cccc1Cl
+Metformin,CN(C)C(=N)NC(=N)N
